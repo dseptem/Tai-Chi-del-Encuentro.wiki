@@ -1,22 +1,29 @@
 Welcome to the Tai-Chi-del-Encuentro wiki!
 
 THEME BASE:
+
 company theme de bootstrap w3school
 
 **-facilitar lectura de texto sobre fondos brillantes/coloridos**
+
 solucionado con css "whitesmoke", agrega un layer de fondo blanco con opacidad reducida sobre el background
 PLUS border-radius a la columna para que quede estético
+
 background: rgba(255,255,255,0.4);
 border-radius:25px;
 
 **-carousel desalinado en chrome**
+
 solucionado con style:
+
 overflow: hidden; z-index: 1000
 
 **mover botones y caption del carousel**
+
 agregar "bottom: -/+ *px;" al style
 
 **-script de proteccion para email**
+
 <script type="text/javascript">
 <!-- 
     // protected email script by Joe Maller
@@ -37,23 +44,30 @@ agregar "bottom: -/+ *px;" al style
 </noscript>
 
 **-columnas centradas/movidas**
+
 solucionado con col-**-offset-*
 
 **-custom fonts**
+
 un font-face por cada font
+
 @font-face {
     font-family:'Matura MT Script Capitals';
     src: url('/assets/Maturasc.ttf');
 }
 
 **-mini scrollbar horizontal en mobile**
+
 solucionado con css: 
+
 html {
     overflow-x: hidden;
 }
 
 **-background roto en mobile:**
+
 solucionado creando dos wallpaper (uno desktop y uno mobile) y luego css:
+
 @media only screen and (max-width: 767px) {
     .megabg {
         /*background-color:#f6eebf*/
@@ -75,6 +89,7 @@ solucionado creando dos wallpaper (uno desktop y uno mobile) y luego css:
 }
 
 **-font antialiased (no funciona en desktop del todo? pero en mobile si) :**
+
 -moz-osx-font-smoothing: grayscale !important;
 text-rendering: optimizeLegibility !important;
 -webkit-font-smoothing: antialiased !important;
