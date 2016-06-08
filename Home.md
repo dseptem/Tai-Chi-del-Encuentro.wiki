@@ -12,7 +12,7 @@ PLUS border-radius a la columna para que quede estético
 background: rgba(255,255,255,0.4);
 border-radius:25px;
 
-**-carousel desalinado en chrome**
+**-carousel desalineado en chrome**
 
 solucionado con style:
 
@@ -94,4 +94,5 @@ solucionado creando dos wallpaper (uno desktop y uno mobile) y luego css:
 text-rendering: optimizeLegibility !important;
 -webkit-font-smoothing: antialiased !important;
 
-    
+**carousel modal roto en chrome:**    
+moviendo el div del modal al final del documento
